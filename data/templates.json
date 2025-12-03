@@ -1,0 +1,17 @@
+[
+  {
+    "id": "blog",
+    "title": "Blog Generator",
+    "prompt": "Write a 500-word blog post about AI in education."
+  },
+  {
+    "id": "email",
+    "title": "Email Writer",
+    "prompt": "Write a polite follow-up email after an interview."
+  },
+  {
+    "id": "summary",
+    "title": "Text Summarizer",
+    "prompt": "Summarize the following text in 4 bullet points."
+  }
+]
